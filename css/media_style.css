@@ -1,0 +1,199 @@
+/* ================================
+   Mobile Size
+================================ */
+@media (max-width: 767px) {
+  h1 {
+    font-size: 2.2rem;
+    text-align: center;
+  }
+  /* ================================
+   Hero SECTION
+================================ */
+  #hero .inner p {
+    text-align: center;
+    font-size: 0.9rem;
+  }
+  #hero .inner div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+  #hero .inner div button {
+    width: 100%;
+    margin: 0 !important;
+  }
+  #hero .col-lg-6:first-child {
+    padding-left: 1rem !important;
+    padding-right: 1rem !important;
+  }
+  #hero .hero-image img {
+    height: 280px;
+    margin-top: 30px;
+    object-fit: cover;
+  }
+  .second-layer-position {
+    bottom: -10px;
+    left: 10px;
+  }
+  #hero .hero-image {
+    padding-bottom: 30px;
+  }
+  /* ================================
+   OUR GAMES SECTION
+================================ */
+  #latest-games header p:first-child::before {
+    content: "";
+    background: linear-gradient(to right, transparent, var(--main-color));
+    width: 34px;
+    height: 2px;
+    position: absolute;
+    left: 28%;
+    top: 50%;
+  }
+  #latest-games header p:first-child::after {
+    content: "";
+    background: linear-gradient(to left, transparent, var(--main-color));
+    width: 34px;
+    height: 2px;
+    position: absolute;
+    right: 28%;
+    top: 50%;
+  }
+
+  .game-card {
+    width: 100%;
+    aspect-ratio: 2 / 0.7;
+  }
+
+  .carousel-item .d-flex {
+    flex-direction: column;
+  }
+  /* ================================
+   WHAT WE DO SECTION
+================================ */
+  #what-we-do header p:first-child::before {
+    content: "";
+    background: linear-gradient(to right, transparent, var(--main-color));
+    width: 34px;
+    height: 2px;
+    position: absolute;
+    left: 28%;
+    top: 50%;
+  }
+  #what-we-do header p:first-child::after {
+    content: "";
+    background: linear-gradient(to left, transparent, var(--main-color));
+    width: 34px;
+    height: 2px;
+    position: absolute;
+    right: 28%;
+    top: 50%;
+  }
+  /* After Line */
+  .after-line {
+    position: relative;
+  }
+  .after-line::after {
+    content: "";
+    position: absolute;
+    bottom: -50px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80%;
+    height: 2px;
+    background: linear-gradient(
+      to right,
+      transparent,
+      var(--main-color),
+      transparent
+    );
+    box-shadow: 0 0 10px var(--main-color);
+  }
+  /* ================================
+   Partners SECTION
+================================ */
+  /* Partners Background */
+  #partners::before {
+    width: 20000%;
+    height: 100%;
+
+  }
+}
+/* ================================
+   Tablet Size
+================================ */
+@media screen and (min-width: 768px) and (max-width: 992px) {
+  #hero .inner h1 {
+    text-align: center;
+  }
+  #hero .inner p {
+    text-align: center;
+  }
+  #hero .d-tab {
+    display: flex;
+    justify-content: center;
+  }
+  /* ================================
+   OUR GAMES SECTION
+================================ */
+  #latest-games header p:first-child::before {
+    content: "";
+    background: linear-gradient(to right, transparent, var(--main-color));
+    width: 48px;
+    height: 2px;
+    position: absolute;
+    left: 36%;
+    top: 50%;
+  }
+  #latest-games header p:first-child::after {
+    content: "";
+    background: linear-gradient(to left, transparent, var(--main-color));
+    width: 48px;
+    height: 2px;
+    position: absolute;
+    right: 36%;
+    top: 50%;
+  }
+  /* ================================
+   WHAT WE DO SECTION
+================================ */
+  #what-we-do header p:first-child::before {
+    content: "";
+    background: linear-gradient(to right, transparent, var(--main-color));
+    width: 48px;
+    height: 2px;
+    position: absolute;
+    left: 36%;
+    top: 50%;
+  }
+  #what-we-do header p:first-child::after {
+    content: "";
+    background: linear-gradient(to left, transparent, var(--main-color));
+    width: 48px;
+    height: 2px;
+    position: absolute;
+    right: 36%;
+    top: 50%;
+  }
+  /* After Line */
+  .after-line {
+    position: relative;
+  }
+  .after-line::after {
+    content: "";
+    position: absolute;
+    bottom: -50px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80%;
+    height: 2px;
+    background: linear-gradient(
+      to right,
+      transparent,
+      var(--main-color),
+      transparent
+    );
+    box-shadow: 0 0 10px var(--main-color);
+  }
+}
